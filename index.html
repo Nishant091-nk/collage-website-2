@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marwadi University</title>
+  <!-- Using a stable Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* small responsive tweaks */
+   .hero {
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Marwadi University</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#outcomes">Outcomes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Full Screen Background Image) -->
+<section class="hero d-flex align-items-center text-white text-center" 
+         style="background: url('https://tse1.mm.bing.net/th/id/OIP.lC1cwjITK46ThW08ckk9hwHaE8?pid=Api&P=0&h=600') center/cover no-repeat; min-height: 100vh;">
+  <div class="container">
+    <h1 class="fw-bold display-4">Welcome to My College</h1>
+    <p class="lead mb-4">A place where education meets excellence.</p>
+    <a href="#courses" class="btn btn-light btn-lg">Explore Courses</a>
+  </div>
+</section>
+
+
+  <!-- Vision Section -->
+  <section id="vision" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Vision</h2>
+      <p class="text-center mx-auto" style="max-width:900px;">To be a center of excellence in education, research, and innovation, preparing students to become responsible global citizens and leaders of tomorrow.</p>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section id="mission" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Mission</h2>
+      <ul class="list-group list-group-flush mx-auto" style="max-width:900px;">
+        <li class="list-group-item">Provide quality education with a focus on practical knowledge.</li>
+        <li class="list-group-item">Promote research and innovation for societal development.</li>
+        <li class="list-group-item">Encourage ethical values and lifelong learning.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Program Specific Outcomes -->
+  <section id="outcomes" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Program Specific Outcomes (PSOs)</h2>
+      <div class="row g-3">
+        <div class="col-sm-6">
+          <div class="card mb-3 h-100">
+            <div class="card-body">
+              <h5 class="card-title">PSO 1</h5>
+              <p class="card-text">Apply fundamental concepts of science and engineering to solve real-world problems.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6">
+          <div class="card mb-3 h-100">
+            <div class="card-body">
+              <h5 class="card-title">PSO 2</h5>
+              <p class="card-text">Develop technical skills and communication abilities to succeed in industry and research.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Offered -->
+  <section id="courses" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Courses Offered</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <div class="card course-card text-center p-3 h-100">
+            <h5 class="card-title">B.Tech (CSE)</h5>
+            <p class="card-text">Computer Science and Engineering</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="card course-card text-center p-3 h-100">
+            <h5 class="card-title">B.Tech (ECE)</h5>
+            <p class="card-text">Electronics and Communication Engineering</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="card course-card text-center p-3 h-100">
+            <h5 class="card-title">B.Tech (ME)</h5>
+            <p class="card-text">Mechanical Engineering</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="card course-card text-center p-3 h-100">
+            <h5 class="card-title">B.Tech (CIVIL)</h5>
+            <p class="card-text">Civil Engineering</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Gallery (responsive columns) -->
+  <section id="gallery" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Image Gallery</h2>
+      <div class="row g-3">
+        <div class="col-12 col-sm-6 col-md-4"><img src="https://tse3.mm.bing.net/th/id/OIP.WhgvDvOS0P6pPcCyFiucbAHaEK?pid=Api&P=0&h=220" class="img-fluid rounded" alt="Event 1" loading="lazy"></div>
+        <div class="col-12 col-sm-6 col-md-4"><img src="https://tse2.mm.bing.net/th/id/OIP.r4TGirlhQ8L1n2-Q15kg8wHaE8?pid=Api&P=0&h=220" class="img-fluid rounded" alt="Event 2" loading="lazy"></div>
+        <div class="col-12 col-sm-6 col-md-4"><img src="https://tse4.mm.bing.net/th/id/OIP.v6biXlUvt5IbWUvGhS_fSAHaF7?pid=Api&P=0&h=220" class="img-fluid rounded" alt="Event 3" loading="lazy"></div>
+        <div class="col-12 col-sm-6 col-md-4"><img src="https://tse1.mm.bing.net/th/id/OIP.rzvfRwzsD7vyj7DSvBcycAHaE8?pid=Api&P=0&h=220" class="img-fluid rounded" alt="Event 4" loading="lazy"></div>
+        <div class="col-12 col-sm-6 col-md-4"><img src="https://cache.careers360.mobi/media/presets/720X480/colleges/social-media/media-gallery/1846/2017/10/5/Marwadi-University-Rajkot7.jpg" class="img-fluid rounded" alt="Event 5" loading="lazy"></div>
+        <div class="col-12 col-sm-6 col-md-4"><img src="https://tse4.mm.bing.net/th/id/OIP.XuoSni3ORUs1W1oPL6XtwgHaEK?pid=Api&P=0&h=220" class="img-fluid rounded" alt="Event 6" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Recruiters (responsive grid) -->
+  <section id="recruiters" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Top Recruiters</h2>
+      <div class="row g-3 justify-content-center align-items-center text-center">
+        <div class="col-4 col-sm-3 col-md-2"><img src="https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/media-kit/tcs-light-logo.png" class="img-fluid recruiter-logo" alt="TCS" loading="lazy"></div>
+        <div class="col-4 col-sm-3 col-md-2"><img src="https://tse4.mm.bing.net/th/id/OIP.-MPawjkpCD-ND1vNxcQl3QHaD4?pid=Api&P=0&h=220" class="img-fluid recruiter-logo" alt="Infosys" loading="lazy"></div>
+        <div class="col-4 col-sm-3 col-md-2"><img src="https://tse1.mm.bing.net/th/id/OIP.H5ju4g9eoE0G9Vt-5gsUHQHaEK?pid=Api&P=0&h=220" class="img-fluid recruiter-logo" alt="Wipro" loading="lazy"></div>
+        <div class="col-4 col-sm-3 col-md-2"><img src="https://tse3.mm.bing.net/th/id/OIP.Jclh43eBj6RgyXzz-R-ZhAHaD7?pid=Api&P=0&h=220" class="img-fluid recruiter-logo" alt="Tech Mahindra" loading="lazy"></div>
+        <div class="col-4 col-sm-3 col-md-2"><img src="https://tse2.mm.bing.net/th/id/OIP.IK2ARuws61sKctFesLjYoQHaDE?pid=Api&P=0&h=220" class="img-fluid recruiter-logo" alt="Accenture" loading="lazy"></div>
+        <div class="col-4 col-sm-3 col-md-2"><img src="https://tse4.mm.bing.net/th/id/OIP.FkiTt7oAduHX1DnGRWP7VwHaGB?pid=Api&P=0&h=220" class="img-fluid recruiter-logo" alt="IBM" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center p-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 My College | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+```// filepath: c:\Users\nisha\OneDrive\Desktop\wt Lab\collageWeb.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My College</title>
+  <!-- Using a stable Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* small responsive tweaks */
+    .hero {
+      padding-top: 3rem;
+      padding-bottom: 3rem;
+    }
+    .hero-img {
+      max-width: 320px;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .course-card, .card { min-height: 150px; }
+    .recruiter-logo { max-height: 60px; object-fit: contain; }
+    @media (max-width: 576px) {
+      .hero { padding: 2rem 1rem; }
+      .recruiter-logo { max-height: 48px; }
+    }
+  </style>
+</head>
+
